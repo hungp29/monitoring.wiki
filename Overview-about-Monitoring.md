@@ -63,15 +63,9 @@
 
 * **Counter**: Đếm số lượng sự kiện (ví dụ: số request, số lỗi).
 
-<img width="691" alt="image" src="https://github.com/user-attachments/assets/0c6be85a-dcfa-4d48-be7d-06eabca0f165" />
-
 * **Gauge**: Biểu diễn trạng thái tại một thời điểm (ví dụ: số lượng connection tới server hiện tại).
 
-<img width="683" alt="image" src="https://github.com/user-attachments/assets/45ee80b3-b6c3-4524-aa00-75faddca188d" />
-
 * **Histogram**: Đo đạc phân phối (ví dụ: độ trễ của các request).
-
-<img width="1391" alt="image" src="https://github.com/user-attachments/assets/d40015c5-0cde-4f18-b033-0276479e25f6" />
 
 * **Summary**: Tương tự Histogram nhưng tính toán trước phần trăm phân vị (percentile).
 
@@ -103,13 +97,13 @@
         * Chuyển đổi dữ liệu sang định dạng Prometheus metrics.
         * Cung cấp endpoint /metrics để Prometheus có thể scrape dữ liệu.
 
-|**Exporter**	|**Mô tả**	|**Endpoint cung cấp**	|
-|---	|---	|---	|
-|**Node Exporter**	|Thu thập metrics về hệ thống (CPU, RAM, Disk)	|/metrics	|
-|MySQL Exporter	|Thu thập metrics từ database MySQL	|/metrics	|
-|**Redis Exporter**	|Thu thập metrics từ Redis	|/metrics	|
-|**JMX Exporter**	|Thu thập metrics từ JVM	|/metrics	|
-|**Kafka Exporter**	|Thu thập metrics từ Kafka	|/metrics	|
+          |**Exporter**	|**Mô tả**	|**Endpoint cung cấp**	|
+          |---	|---	|---	|
+          |**Node Exporter**	|Thu thập metrics về hệ thống (CPU, RAM, Disk)	|/metrics	|
+          |MySQL Exporter	|Thu thập metrics từ database MySQL	|/metrics	|
+          |**Redis Exporter**	|Thu thập metrics từ Redis	|/metrics	|
+          |**JMX Exporter**	|Thu thập metrics từ JVM	|/metrics	|
+          |**Kafka Exporter**	|Thu thập metrics từ Kafka	|/metrics	|
 
     * **PromQL**: Ngôn ngữ truy vấn mạnh mẽ để phân tích metrics.
 
@@ -118,7 +112,7 @@
     * Alertmanager: Quản lý và gửi alert.
     * Pushgateway: Xử lý metrics push từ các job tạm thời, Prometheus sau đó sẽ scrape metrics từ Pushgateway thay vì job trực tiếp.
 
-    ![image](https://github.com/user-attachments/assets/207e2ab4-8b73-4e72-944f-9d3ac4cf3345)
+        ![image](https://github.com/user-attachments/assets/207e2ab4-8b73-4e72-944f-9d3ac4cf3345)
 
         * **Lợi ích của Push-based**
             * **Giảm Tải lên Các Service**: Khi các target đẩy dữ liệu metric, việc tải lên các monitored services giảm xuống vì chúng chỉ report metric khi có, không phải vào mỗi chu kỳ lấy dữ liệu.
