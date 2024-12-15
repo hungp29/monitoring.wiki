@@ -63,15 +63,15 @@
 
 * **Counter**: Đếm số lượng sự kiện (ví dụ: số request, số lỗi).
 
-[Image: image.png]
+<img width="691" alt="image" src="https://github.com/user-attachments/assets/0c6be85a-dcfa-4d48-be7d-06eabca0f165" />
 
 * **Gauge**: Biểu diễn trạng thái tại một thời điểm (ví dụ: số lượng connection tới server hiện tại).
 
-[Image: image.png]
+<img width="683" alt="image" src="https://github.com/user-attachments/assets/45ee80b3-b6c3-4524-aa00-75faddca188d" />
 
 * **Histogram**: Đo đạc phân phối (ví dụ: độ trễ của các request).
 
-[Image: image.png]
+<img width="1391" alt="image" src="https://github.com/user-attachments/assets/d40015c5-0cde-4f18-b033-0276479e25f6" />
 * **Summary**: Tương tự Histogram nhưng tính toán trước phần trăm phân vị (percentile).
 
 ## **3. Prometheus và cơ chế hoạt động**
