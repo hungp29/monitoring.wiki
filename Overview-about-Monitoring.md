@@ -63,9 +63,15 @@
 
 * **Counter**: Đếm số lượng sự kiện (ví dụ: số request, số lỗi).
 
+    ![image](https://github.com/user-attachments/assets/b17e3e53-a26e-49c6-b437-71c58881b91f)
+
 * **Gauge**: Biểu diễn trạng thái tại một thời điểm (ví dụ: số lượng connection tới server hiện tại).
 
+    ![image](https://github.com/user-attachments/assets/5ddfad96-de90-4214-80c0-3e58ed798046)
+
 * **Histogram**: Đo đạc phân phối (ví dụ: độ trễ của các request).
+
+    ![image](https://github.com/user-attachments/assets/25b73583-a8ac-40a1-b22e-ed29e53a0f87)
 
 * **Summary**: Tương tự Histogram nhưng tính toán trước phần trăm phân vị (percentile).
 
