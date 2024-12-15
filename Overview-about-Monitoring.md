@@ -72,12 +72,15 @@
 * **Histogram**: Đo đạc phân phối (ví dụ: độ trễ của các request).
 
 <img width="1391" alt="image" src="https://github.com/user-attachments/assets/d40015c5-0cde-4f18-b033-0276479e25f6" />
+
 * **Summary**: Tương tự Histogram nhưng tính toán trước phần trăm phân vị (percentile).
 
 ## **3. Prometheus và cơ chế hoạt động**
 
 **Prometheus** là một hệ thống giám sát và cảnh báo mã nguồn mở, tập trung vào việc thu thập, lưu trữ và truy vấn các metrics.
-[Image: image.png]
+
+![image](https://github.com/user-attachments/assets/de7d4195-ff9e-4e8d-9ca8-68feb2b089fd)
+
 *  **Chức năng chính:**
     * Thu thập metrics từ các application hoặc service thông qua giao thức HTTP.
     * Lưu trữ dữ liệu theo kiểu time-series (theo thời gian).
@@ -109,12 +112,14 @@
 |**Kafka Exporter**	|Thu thập metrics từ Kafka	|/metrics	|
 
     * **PromQL**: Ngôn ngữ truy vấn mạnh mẽ để phân tích metrics.
+
 * **Hệ sinh thái Prometheus**:
     * Prometheus Server.
     * Alertmanager: Quản lý và gửi alert.
     * Pushgateway: Xử lý metrics push từ các job tạm thời, Prometheus sau đó sẽ scrape metrics từ Pushgateway thay vì job trực tiếp.
 
-[Image: image.png]
+    ![image](https://github.com/user-attachments/assets/207e2ab4-8b73-4e72-944f-9d3ac4cf3345)
+
         * **Lợi ích của Push-based**
             * **Giảm Tải lên Các Service**: Khi các target đẩy dữ liệu metric, việc tải lên các monitored services giảm xuống vì chúng chỉ report metric khi có, không phải vào mỗi chu kỳ lấy dữ liệu.
             * **Linh Hoạt**: Phù hợp với short-lived jobs vì các job không chạy đủ lâu để monitoring system có thể lấy dữ liệu, các môi trường mà các target không thể expose endpoint để thu thập dữ liệu.
@@ -155,7 +160,6 @@
 
 ## **4. Dashboard và Visualization**
 
-[Image: image.png]
 * **Vai trò của Dashboard**:
     * Trực quan hóa metrics một cách dễ hiểu.
     * Hỗ trợ quyết định nhanh chóng khi xảy ra sự cố.
